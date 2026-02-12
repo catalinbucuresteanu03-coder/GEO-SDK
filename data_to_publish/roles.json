@@ -1,0 +1,52 @@
+[
+  {
+    "name": "Technical program manager",
+    "description": "Drive complex, cross-functional InfoSec initiatives, managing operational challenges and security projects with a pragmatic agile mindset, technical expertise and strong communication skills.",
+    "skills": [
+      "Data analysis",
+      "Communication",
+      "Blockchain architecture",
+      "Crypto technical fluency",
+      "Security mindset",
+      "Leadership",
+      "Token literacy"
+    ]
+  },
+  {
+    "name": "CMO",
+    "description": "Executive responsible for an organization's overall marketing strategy, brand development and customer outreach.",
+    "skills": [
+      "Strategy",
+      "Growth marketing",
+      "Brand development",
+      "Product marketing",
+      "Data literacy",
+      "Leadership",
+      "Operational rigor"
+    ]
+  },
+  {
+    "name": "Customer support specialist",
+    "description": "Provide frontline support for Binance P2P market, resolving customer inquiries and maintaining high-quality service standards.",
+    "skills": [
+      "Problem solving",
+      "Operational rigor",
+      "Tech stack proficiency",
+      "Emotional intelligence",
+      "Customer advocacy"
+    ]
+  },
+  {
+    "name": "VP of communications",
+    "description": "Senior leader who sets and runs the organization's internal and external communications strategy; protecting and strengthening brand, reputation, shaping messaging and acting as the key media spokesperson function.",
+    "skills": [
+      "Strategy",
+      "Media relations",
+      "Issues management",
+      "Crisis management",
+      "Investor relations",
+      "Content strategy",
+      "Leadership"
+    ]
+  }
+]

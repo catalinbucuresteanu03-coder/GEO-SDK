@@ -1,0 +1,1166 @@
+[
+  {
+    "type": "createEntity",
+    "id": "a47194eb894745579dbb72c695f1cce8",
+    "values": [
+      {
+        "property": "a126ca530c8e48d5b88882c734c38935",
+        "value": {
+          "type": "text",
+          "value": "Skills",
+          "language": "090adac0fca4822e8e719263e67620ec"
+        }
+      },
+      {
+        "property": "9b1f76ff9711404c861e59dc3fa7d037",
+        "value": {
+          "type": "text",
+          "value": "Skills associated with this role.",
+          "language": "090adac0fca4822e8e719263e67620ec"
+        }
+      }
+    ]
+  },
+  {
+    "type": "createRelation",
+    "id": "03eb5d051e954fd886ff1f5a4f9b4942",
+    "entity": "4728e95e5f7145d2b6d9777fff9ba90d",
+    "from": "a47194eb894745579dbb72c695f1cce8",
+    "to": "808a04ceb21c4d888ad12e240613e5ca",
+    "relationType": "8f151ba4de204e3c9cb499ddf96f48f1"
+  },
+  {
+    "type": "createEntity",
+    "id": "bff2a3952b694d9bbd4a6e5f9fe1714f",
+    "values": [
+      {
+        "property": "a126ca530c8e48d5b88882c734c38935",
+        "value": {
+          "type": "text",
+          "value": "Roles",
+          "language": "090adac0fca4822e8e719263e67620ec"
+        }
+      },
+      {
+        "property": "9b1f76ff9711404c861e59dc3fa7d037",
+        "value": {
+          "type": "text",
+          "value": "Roles that require this skill.",
+          "language": "090adac0fca4822e8e719263e67620ec"
+        }
+      }
+    ]
+  },
+  {
+    "type": "createRelation",
+    "id": "c60171f7d8824801b2dffc06e820ed69",
+    "entity": "10d7f1e3d8994a3e8e08a6cbc691e424",
+    "from": "bff2a3952b694d9bbd4a6e5f9fe1714f",
+    "to": "808a04ceb21c4d888ad12e240613e5ca",
+    "relationType": "8f151ba4de204e3c9cb499ddf96f48f1"
+  },
+  {
+    "type": "createEntity",
+    "id": "8b3c3562f5664308adf4ef9827a55485",
+    "values": [
+      {
+        "property": "a126ca530c8e48d5b88882c734c38935",
+        "value": {
+          "type": "text",
+          "value": "Data analysis",
+          "language": "090adac0fca4822e8e719263e67620ec"
+        }
+      },
+      {
+        "property": "9b1f76ff9711404c861e59dc3fa7d037",
+        "value": {
+          "type": "text",
+          "value": "Interpreting, cleaning, and transforming structured or unstructured data to identify patterns, generate insights, and support evidence-based decision-making using statistical methods, analytical tools, and visualization techniques.",
+          "language": "090adac0fca4822e8e719263e67620ec"
+        }
+      }
+    ]
+  },
+  {
+    "type": "createRelation",
+    "id": "7bdc67c33e424ef7872d755ad700ea36",
+    "entity": "6a658d87535644ae8216218408dd0084",
+    "from": "8b3c3562f5664308adf4ef9827a55485",
+    "to": "9ca6ab1f3a114e49bbaf72e0c9a985cf",
+    "relationType": "8f151ba4de204e3c9cb499ddf96f48f1"
+  },
+  {
+    "type": "createEntity",
+    "id": "e7058a0d63c74e508e66979a0d06c7b0",
+    "values": [
+      {
+        "property": "a126ca530c8e48d5b88882c734c38935",
+        "value": {
+          "type": "text",
+          "value": "Communication",
+          "language": "090adac0fca4822e8e719263e67620ec"
+        }
+      },
+      {
+        "property": "9b1f76ff9711404c861e59dc3fa7d037",
+        "value": {
+          "type": "text",
+          "value": "Clearly conveying ideas, information, and intent through written, verbal, and nonverbal methods while actively listening, adapting to audiences, and fostering mutual understanding and collaboration.",
+          "language": "090adac0fca4822e8e719263e67620ec"
+        }
+      }
+    ]
+  },
+  {
+    "type": "createRelation",
+    "id": "002168e3a6f743bc8f7d1a77770bfdc0",
+    "entity": "978e4dfcdd8341aa80ea13bc869ca20c",
+    "from": "e7058a0d63c74e508e66979a0d06c7b0",
+    "to": "9ca6ab1f3a114e49bbaf72e0c9a985cf",
+    "relationType": "8f151ba4de204e3c9cb499ddf96f48f1"
+  },
+  {
+    "type": "createEntity",
+    "id": "4729dab974ad46e9b0669834aea685be",
+    "values": [
+      {
+        "property": "a126ca530c8e48d5b88882c734c38935",
+        "value": {
+          "type": "text",
+          "value": "Blockchain architecture",
+          "language": "090adac0fca4822e8e719263e67620ec"
+        }
+      },
+      {
+        "property": "9b1f76ff9711404c861e59dc3fa7d037",
+        "value": {
+          "type": "text",
+          "value": "Designing and structuring decentralized systems including consensus mechanisms, network topology, smart contract frameworks, and data models to ensure security, scalability, interoperability, and efficient on chain operations.",
+          "language": "090adac0fca4822e8e719263e67620ec"
+        }
+      }
+    ]
+  },
+  {
+    "type": "createRelation",
+    "id": "f6e10cf01ab0411ab1fd443d1eab355d",
+    "entity": "d6d083c748ac4d3bbfc4bcdc5fa8490f",
+    "from": "4729dab974ad46e9b0669834aea685be",
+    "to": "9ca6ab1f3a114e49bbaf72e0c9a985cf",
+    "relationType": "8f151ba4de204e3c9cb499ddf96f48f1"
+  },
+  {
+    "type": "createEntity",
+    "id": "04d633cafcf1420e85f9318d2b386abc",
+    "values": [
+      {
+        "property": "a126ca530c8e48d5b88882c734c38935",
+        "value": {
+          "type": "text",
+          "value": "Lead generation",
+          "language": "090adac0fca4822e8e719263e67620ec"
+        }
+      },
+      {
+        "property": "9b1f76ff9711404c861e59dc3fa7d037",
+        "value": {
+          "type": "text",
+          "value": "Identifying and attracting potential customers through targeted outreach, content strategies, data analysis, and campaign optimization to build qualified prospect pipelines and support business growth.",
+          "language": "090adac0fca4822e8e719263e67620ec"
+        }
+      }
+    ]
+  },
+  {
+    "type": "createRelation",
+    "id": "2c2c26111bdc422e9b45a8092e36c966",
+    "entity": "237eeb99d6dd4faebff2ac0f9efe8297",
+    "from": "04d633cafcf1420e85f9318d2b386abc",
+    "to": "9ca6ab1f3a114e49bbaf72e0c9a985cf",
+    "relationType": "8f151ba4de204e3c9cb499ddf96f48f1"
+  },
+  {
+    "type": "createEntity",
+    "id": "5134a81cc0b9442b9d49ea2cf4ebfad0",
+    "values": [
+      {
+        "property": "a126ca530c8e48d5b88882c734c38935",
+        "value": {
+          "type": "text",
+          "value": "Team development",
+          "language": "090adac0fca4822e8e719263e67620ec"
+        }
+      },
+      {
+        "property": "9b1f76ff9711404c861e59dc3fa7d037",
+        "value": {
+          "type": "text",
+          "value": "Building capabilities within a group through coaching, mentoring, training, and delegation to enhance individual and collective performance.",
+          "language": "090adac0fca4822e8e719263e67620ec"
+        }
+      }
+    ]
+  },
+  {
+    "type": "createRelation",
+    "id": "76218403147e456fb616685ffc556827",
+    "entity": "a8d329d52fd14d22b85d3950cd210846",
+    "from": "5134a81cc0b9442b9d49ea2cf4ebfad0",
+    "to": "9ca6ab1f3a114e49bbaf72e0c9a985cf",
+    "relationType": "8f151ba4de204e3c9cb499ddf96f48f1"
+  },
+  {
+    "type": "createEntity",
+    "id": "2e4b94e0a9224ea4845b8d6017e2b01a",
+    "values": [
+      {
+        "property": "a126ca530c8e48d5b88882c734c38935",
+        "value": {
+          "type": "text",
+          "value": "Crypto technical fluency",
+          "language": "090adac0fca4822e8e719263e67620ec"
+        }
+      }
+    ]
+  },
+  {
+    "type": "createRelation",
+    "id": "c81291967aed4024b59a5daf78b584ab",
+    "entity": "995ae4d7734049a686fdd5efc147f6be",
+    "from": "2e4b94e0a9224ea4845b8d6017e2b01a",
+    "to": "9ca6ab1f3a114e49bbaf72e0c9a985cf",
+    "relationType": "8f151ba4de204e3c9cb499ddf96f48f1"
+  },
+  {
+    "type": "createEntity",
+    "id": "41a244a366c94fcf9e77eb9fba5a6080",
+    "values": [
+      {
+        "property": "a126ca530c8e48d5b88882c734c38935",
+        "value": {
+          "type": "text",
+          "value": "Security mindset",
+          "language": "090adac0fca4822e8e719263e67620ec"
+        }
+      }
+    ]
+  },
+  {
+    "type": "createRelation",
+    "id": "91da1acf8c3941ff83bebcdd18ab354a",
+    "entity": "198761651c884772b23a7d5e5861d99d",
+    "from": "41a244a366c94fcf9e77eb9fba5a6080",
+    "to": "9ca6ab1f3a114e49bbaf72e0c9a985cf",
+    "relationType": "8f151ba4de204e3c9cb499ddf96f48f1"
+  },
+  {
+    "type": "createEntity",
+    "id": "39ef7271a89f432395a39f9e845f9768",
+    "values": [
+      {
+        "property": "a126ca530c8e48d5b88882c734c38935",
+        "value": {
+          "type": "text",
+          "value": "Leadership",
+          "language": "090adac0fca4822e8e719263e67620ec"
+        }
+      }
+    ]
+  },
+  {
+    "type": "createRelation",
+    "id": "e397cee8b7524ecf93dfbfdeb337680d",
+    "entity": "08b42fc36e004fa288a14b9b20132db5",
+    "from": "39ef7271a89f432395a39f9e845f9768",
+    "to": "9ca6ab1f3a114e49bbaf72e0c9a985cf",
+    "relationType": "8f151ba4de204e3c9cb499ddf96f48f1"
+  },
+  {
+    "type": "createEntity",
+    "id": "c91bcfc152d343a997860bf3366d4cc4",
+    "values": [
+      {
+        "property": "a126ca530c8e48d5b88882c734c38935",
+        "value": {
+          "type": "text",
+          "value": "Token literacy",
+          "language": "090adac0fca4822e8e719263e67620ec"
+        }
+      }
+    ]
+  },
+  {
+    "type": "createRelation",
+    "id": "1835cad662a34bcaa0549c4a37fc06ae",
+    "entity": "05a2b142941d49e8af1cb6e18c83c925",
+    "from": "c91bcfc152d343a997860bf3366d4cc4",
+    "to": "9ca6ab1f3a114e49bbaf72e0c9a985cf",
+    "relationType": "8f151ba4de204e3c9cb499ddf96f48f1"
+  },
+  {
+    "type": "createEntity",
+    "id": "1827d4b708aa4de898700de23a45213a",
+    "values": [
+      {
+        "property": "a126ca530c8e48d5b88882c734c38935",
+        "value": {
+          "type": "text",
+          "value": "Strategy",
+          "language": "090adac0fca4822e8e719263e67620ec"
+        }
+      }
+    ]
+  },
+  {
+    "type": "createRelation",
+    "id": "e454457f475a41d285e008ddd6f7bc61",
+    "entity": "13f19713bd944d3aa949294a8c5ce4db",
+    "from": "1827d4b708aa4de898700de23a45213a",
+    "to": "9ca6ab1f3a114e49bbaf72e0c9a985cf",
+    "relationType": "8f151ba4de204e3c9cb499ddf96f48f1"
+  },
+  {
+    "type": "createEntity",
+    "id": "b39a5e2a56a548499e6eb86a056ce8af",
+    "values": [
+      {
+        "property": "a126ca530c8e48d5b88882c734c38935",
+        "value": {
+          "type": "text",
+          "value": "Growth marketing",
+          "language": "090adac0fca4822e8e719263e67620ec"
+        }
+      }
+    ]
+  },
+  {
+    "type": "createRelation",
+    "id": "cf920d22cd114526934800b9d8e2410f",
+    "entity": "e57e3238c9b2481f91ac9a0fdd907b97",
+    "from": "b39a5e2a56a548499e6eb86a056ce8af",
+    "to": "9ca6ab1f3a114e49bbaf72e0c9a985cf",
+    "relationType": "8f151ba4de204e3c9cb499ddf96f48f1"
+  },
+  {
+    "type": "createEntity",
+    "id": "b512a3fb7bf447d395880876efae2f69",
+    "values": [
+      {
+        "property": "a126ca530c8e48d5b88882c734c38935",
+        "value": {
+          "type": "text",
+          "value": "Brand development",
+          "language": "090adac0fca4822e8e719263e67620ec"
+        }
+      }
+    ]
+  },
+  {
+    "type": "createRelation",
+    "id": "19a52d0e5fd241f1816d706b77e3a4ff",
+    "entity": "1b3a0ce739ad447aab65ea7186cdd346",
+    "from": "b512a3fb7bf447d395880876efae2f69",
+    "to": "9ca6ab1f3a114e49bbaf72e0c9a985cf",
+    "relationType": "8f151ba4de204e3c9cb499ddf96f48f1"
+  },
+  {
+    "type": "createEntity",
+    "id": "68f0e2e551c84c78a348560deb90b8cf",
+    "values": [
+      {
+        "property": "a126ca530c8e48d5b88882c734c38935",
+        "value": {
+          "type": "text",
+          "value": "Product marketing",
+          "language": "090adac0fca4822e8e719263e67620ec"
+        }
+      }
+    ]
+  },
+  {
+    "type": "createRelation",
+    "id": "8254194e57064df38a66c2c59790e259",
+    "entity": "ac8dd730a4f94b8fb6bf61a069760b00",
+    "from": "68f0e2e551c84c78a348560deb90b8cf",
+    "to": "9ca6ab1f3a114e49bbaf72e0c9a985cf",
+    "relationType": "8f151ba4de204e3c9cb499ddf96f48f1"
+  },
+  {
+    "type": "createEntity",
+    "id": "8b5f51341dee4947a0bbbbe77dddb021",
+    "values": [
+      {
+        "property": "a126ca530c8e48d5b88882c734c38935",
+        "value": {
+          "type": "text",
+          "value": "Data literacy",
+          "language": "090adac0fca4822e8e719263e67620ec"
+        }
+      }
+    ]
+  },
+  {
+    "type": "createRelation",
+    "id": "d84fc2bf85134c65846845a7eeb010fd",
+    "entity": "1139ed687fb64bac8d0ca3e3a94b2e37",
+    "from": "8b5f51341dee4947a0bbbbe77dddb021",
+    "to": "9ca6ab1f3a114e49bbaf72e0c9a985cf",
+    "relationType": "8f151ba4de204e3c9cb499ddf96f48f1"
+  },
+  {
+    "type": "createEntity",
+    "id": "2f61d2366a8540cb8b13805a0f2b7636",
+    "values": [
+      {
+        "property": "a126ca530c8e48d5b88882c734c38935",
+        "value": {
+          "type": "text",
+          "value": "Operational rigor",
+          "language": "090adac0fca4822e8e719263e67620ec"
+        }
+      }
+    ]
+  },
+  {
+    "type": "createRelation",
+    "id": "59f4e16188724c5ba04f7f320bc44ae7",
+    "entity": "cea7ed20980d4e2e9a29ee2d5ac32024",
+    "from": "2f61d2366a8540cb8b13805a0f2b7636",
+    "to": "9ca6ab1f3a114e49bbaf72e0c9a985cf",
+    "relationType": "8f151ba4de204e3c9cb499ddf96f48f1"
+  },
+  {
+    "type": "createEntity",
+    "id": "eda164036b3e4828a802aef36973376e",
+    "values": [
+      {
+        "property": "a126ca530c8e48d5b88882c734c38935",
+        "value": {
+          "type": "text",
+          "value": "Problem solving",
+          "language": "090adac0fca4822e8e719263e67620ec"
+        }
+      }
+    ]
+  },
+  {
+    "type": "createRelation",
+    "id": "1466eb466b92409bb4e3573d5cc2de39",
+    "entity": "d7bcfe295bd447729bf5c9668880fc6e",
+    "from": "eda164036b3e4828a802aef36973376e",
+    "to": "9ca6ab1f3a114e49bbaf72e0c9a985cf",
+    "relationType": "8f151ba4de204e3c9cb499ddf96f48f1"
+  },
+  {
+    "type": "createEntity",
+    "id": "18f2130eaf3b45fb9fe77e8197507251",
+    "values": [
+      {
+        "property": "a126ca530c8e48d5b88882c734c38935",
+        "value": {
+          "type": "text",
+          "value": "Tech stack proficiency",
+          "language": "090adac0fca4822e8e719263e67620ec"
+        }
+      }
+    ]
+  },
+  {
+    "type": "createRelation",
+    "id": "be3a8853f73c4594a1dfbf8f16feb5ab",
+    "entity": "c709ddd002a54c27b0a16deffe344b92",
+    "from": "18f2130eaf3b45fb9fe77e8197507251",
+    "to": "9ca6ab1f3a114e49bbaf72e0c9a985cf",
+    "relationType": "8f151ba4de204e3c9cb499ddf96f48f1"
+  },
+  {
+    "type": "createEntity",
+    "id": "937bc62e038b4fe59a598d1065be0a20",
+    "values": [
+      {
+        "property": "a126ca530c8e48d5b88882c734c38935",
+        "value": {
+          "type": "text",
+          "value": "Emotional intelligence",
+          "language": "090adac0fca4822e8e719263e67620ec"
+        }
+      }
+    ]
+  },
+  {
+    "type": "createRelation",
+    "id": "0d28d36ed0054de0b296bf631b0802d6",
+    "entity": "3eb5a3b44c2d4273a6f66006623c0550",
+    "from": "937bc62e038b4fe59a598d1065be0a20",
+    "to": "9ca6ab1f3a114e49bbaf72e0c9a985cf",
+    "relationType": "8f151ba4de204e3c9cb499ddf96f48f1"
+  },
+  {
+    "type": "createEntity",
+    "id": "d7a78bf6139c463497da58c8d869241e",
+    "values": [
+      {
+        "property": "a126ca530c8e48d5b88882c734c38935",
+        "value": {
+          "type": "text",
+          "value": "Customer advocacy",
+          "language": "090adac0fca4822e8e719263e67620ec"
+        }
+      }
+    ]
+  },
+  {
+    "type": "createRelation",
+    "id": "24a2aec3ac644a8591f623a2c594c5e3",
+    "entity": "f422fb00655a44208b02e7288667bc58",
+    "from": "d7a78bf6139c463497da58c8d869241e",
+    "to": "9ca6ab1f3a114e49bbaf72e0c9a985cf",
+    "relationType": "8f151ba4de204e3c9cb499ddf96f48f1"
+  },
+  {
+    "type": "createEntity",
+    "id": "f9e630eb5e7b41c7ba615aa2e4f26121",
+    "values": [
+      {
+        "property": "a126ca530c8e48d5b88882c734c38935",
+        "value": {
+          "type": "text",
+          "value": "Media relations",
+          "language": "090adac0fca4822e8e719263e67620ec"
+        }
+      }
+    ]
+  },
+  {
+    "type": "createRelation",
+    "id": "c79324d734ef4ff982e6a5bd70d52082",
+    "entity": "08a340224fbb4eb5a25de183180fc124",
+    "from": "f9e630eb5e7b41c7ba615aa2e4f26121",
+    "to": "9ca6ab1f3a114e49bbaf72e0c9a985cf",
+    "relationType": "8f151ba4de204e3c9cb499ddf96f48f1"
+  },
+  {
+    "type": "createEntity",
+    "id": "5a74f0df02ff4a22bd37e10dd845b950",
+    "values": [
+      {
+        "property": "a126ca530c8e48d5b88882c734c38935",
+        "value": {
+          "type": "text",
+          "value": "Issues management",
+          "language": "090adac0fca4822e8e719263e67620ec"
+        }
+      }
+    ]
+  },
+  {
+    "type": "createRelation",
+    "id": "e0a8cdfb2f4048a086514204ef0d7afa",
+    "entity": "af9bfcd8eb3248b387ce27d6407efa4a",
+    "from": "5a74f0df02ff4a22bd37e10dd845b950",
+    "to": "9ca6ab1f3a114e49bbaf72e0c9a985cf",
+    "relationType": "8f151ba4de204e3c9cb499ddf96f48f1"
+  },
+  {
+    "type": "createEntity",
+    "id": "5b7f540592bb48a388e2c0eeed30c51f",
+    "values": [
+      {
+        "property": "a126ca530c8e48d5b88882c734c38935",
+        "value": {
+          "type": "text",
+          "value": "Crisis management",
+          "language": "090adac0fca4822e8e719263e67620ec"
+        }
+      }
+    ]
+  },
+  {
+    "type": "createRelation",
+    "id": "ab7bd5564b5043c89fb8173f9e151410",
+    "entity": "9e7a7daab5244d49b976d7f9f6578251",
+    "from": "5b7f540592bb48a388e2c0eeed30c51f",
+    "to": "9ca6ab1f3a114e49bbaf72e0c9a985cf",
+    "relationType": "8f151ba4de204e3c9cb499ddf96f48f1"
+  },
+  {
+    "type": "createEntity",
+    "id": "4841df0805aa4e75960a06176fb1ec25",
+    "values": [
+      {
+        "property": "a126ca530c8e48d5b88882c734c38935",
+        "value": {
+          "type": "text",
+          "value": "Investor relations",
+          "language": "090adac0fca4822e8e719263e67620ec"
+        }
+      }
+    ]
+  },
+  {
+    "type": "createRelation",
+    "id": "62d370414a5044be9415f776f269e962",
+    "entity": "9dc39c8b391b42438561220857eb5b57",
+    "from": "4841df0805aa4e75960a06176fb1ec25",
+    "to": "9ca6ab1f3a114e49bbaf72e0c9a985cf",
+    "relationType": "8f151ba4de204e3c9cb499ddf96f48f1"
+  },
+  {
+    "type": "createEntity",
+    "id": "55aa4251284644f9bbbc612b0a83a1cb",
+    "values": [
+      {
+        "property": "a126ca530c8e48d5b88882c734c38935",
+        "value": {
+          "type": "text",
+          "value": "Content strategy",
+          "language": "090adac0fca4822e8e719263e67620ec"
+        }
+      }
+    ]
+  },
+  {
+    "type": "createRelation",
+    "id": "e4e0e1b115494c789dbf15649630be9c",
+    "entity": "36c9cc46836240129e197bb791af24d6",
+    "from": "55aa4251284644f9bbbc612b0a83a1cb",
+    "to": "9ca6ab1f3a114e49bbaf72e0c9a985cf",
+    "relationType": "8f151ba4de204e3c9cb499ddf96f48f1"
+  },
+  {
+    "type": "createEntity",
+    "id": "fad182c0fe9640b4ac7f6b9186614cf6",
+    "values": [
+      {
+        "property": "a126ca530c8e48d5b88882c734c38935",
+        "value": {
+          "type": "text",
+          "value": "Technical program manager",
+          "language": "090adac0fca4822e8e719263e67620ec"
+        }
+      },
+      {
+        "property": "9b1f76ff9711404c861e59dc3fa7d037",
+        "value": {
+          "type": "text",
+          "value": "Drive complex, cross-functional InfoSec initiatives, managing operational challenges and security projects with a pragmatic agile mindset, technical expertise and strong communication skills.",
+          "language": "090adac0fca4822e8e719263e67620ec"
+        }
+      }
+    ]
+  },
+  {
+    "type": "createRelation",
+    "id": "2fe19d5c00394483bc7824e8f55a63d0",
+    "entity": "5d103fe87f7f48a29891aa3ebe26164c",
+    "from": "fad182c0fe9640b4ac7f6b9186614cf6",
+    "to": "e4e366e9d5554b6892bf7358e824afd2",
+    "relationType": "8f151ba4de204e3c9cb499ddf96f48f1"
+  },
+  {
+    "type": "createRelation",
+    "id": "706f09db5bd342c7adad69d0d41ef32a",
+    "entity": "9d54afd3b16f4c2d83ce39ae2149ca48",
+    "from": "fad182c0fe9640b4ac7f6b9186614cf6",
+    "to": "8b3c3562f5664308adf4ef9827a55485",
+    "relationType": "a47194eb894745579dbb72c695f1cce8"
+  },
+  {
+    "type": "createRelation",
+    "id": "2361c7f916f9476487c93e509928c5e2",
+    "entity": "9eb10405196846f4975f6cca91b2a858",
+    "from": "fad182c0fe9640b4ac7f6b9186614cf6",
+    "to": "e7058a0d63c74e508e66979a0d06c7b0",
+    "relationType": "a47194eb894745579dbb72c695f1cce8"
+  },
+  {
+    "type": "createRelation",
+    "id": "ba0982ea5d624cc9a73d4a863d54ba79",
+    "entity": "7468bc46368c4155b2a7aa8743fe2295",
+    "from": "fad182c0fe9640b4ac7f6b9186614cf6",
+    "to": "4729dab974ad46e9b0669834aea685be",
+    "relationType": "a47194eb894745579dbb72c695f1cce8"
+  },
+  {
+    "type": "createRelation",
+    "id": "cfb9955be1244d5c9f0104503e9e514d",
+    "entity": "3c418dc476d14d2789bcc8c25d1d669f",
+    "from": "fad182c0fe9640b4ac7f6b9186614cf6",
+    "to": "2e4b94e0a9224ea4845b8d6017e2b01a",
+    "relationType": "a47194eb894745579dbb72c695f1cce8"
+  },
+  {
+    "type": "createRelation",
+    "id": "4d16ebeb1d6a45a9afb48e7a6c8225af",
+    "entity": "8ca544bf3aa8495ab3a5673d820398b7",
+    "from": "fad182c0fe9640b4ac7f6b9186614cf6",
+    "to": "41a244a366c94fcf9e77eb9fba5a6080",
+    "relationType": "a47194eb894745579dbb72c695f1cce8"
+  },
+  {
+    "type": "createRelation",
+    "id": "0c5b5499e17843efb290a1893f0e35c5",
+    "entity": "c19440b1bebe42f990ef8465dd03773a",
+    "from": "fad182c0fe9640b4ac7f6b9186614cf6",
+    "to": "39ef7271a89f432395a39f9e845f9768",
+    "relationType": "a47194eb894745579dbb72c695f1cce8"
+  },
+  {
+    "type": "createRelation",
+    "id": "124b1f6cf845426b9cdc5d89c265a5a6",
+    "entity": "d5412d6ab8634c6d8f1812cd2f073f9b",
+    "from": "fad182c0fe9640b4ac7f6b9186614cf6",
+    "to": "c91bcfc152d343a997860bf3366d4cc4",
+    "relationType": "a47194eb894745579dbb72c695f1cce8"
+  },
+  {
+    "type": "createEntity",
+    "id": "33c3b057df294788bfaf5595e8610813",
+    "values": [
+      {
+        "property": "a126ca530c8e48d5b88882c734c38935",
+        "value": {
+          "type": "text",
+          "value": "CMO",
+          "language": "090adac0fca4822e8e719263e67620ec"
+        }
+      },
+      {
+        "property": "9b1f76ff9711404c861e59dc3fa7d037",
+        "value": {
+          "type": "text",
+          "value": "Executive responsible for an organization's overall marketing strategy, brand development and customer outreach.",
+          "language": "090adac0fca4822e8e719263e67620ec"
+        }
+      }
+    ]
+  },
+  {
+    "type": "createRelation",
+    "id": "ae7bb342a54644e8a075c112625566c4",
+    "entity": "b65585e5637e4ae09ddc413a6baf354b",
+    "from": "33c3b057df294788bfaf5595e8610813",
+    "to": "e4e366e9d5554b6892bf7358e824afd2",
+    "relationType": "8f151ba4de204e3c9cb499ddf96f48f1"
+  },
+  {
+    "type": "createRelation",
+    "id": "2d4555fc63b4415ab2deefb30941b47e",
+    "entity": "3ce36c3dd6ca46b689b09b19d03870ad",
+    "from": "33c3b057df294788bfaf5595e8610813",
+    "to": "1827d4b708aa4de898700de23a45213a",
+    "relationType": "a47194eb894745579dbb72c695f1cce8"
+  },
+  {
+    "type": "createRelation",
+    "id": "d6be5164bfaf4186bad945efb66e5b77",
+    "entity": "84533cbe032b407b9cc0b8c309b24bcb",
+    "from": "33c3b057df294788bfaf5595e8610813",
+    "to": "b39a5e2a56a548499e6eb86a056ce8af",
+    "relationType": "a47194eb894745579dbb72c695f1cce8"
+  },
+  {
+    "type": "createRelation",
+    "id": "5bf67462440b489798c24db771dad418",
+    "entity": "8c48947a7bc94da98c5882598300b40a",
+    "from": "33c3b057df294788bfaf5595e8610813",
+    "to": "b512a3fb7bf447d395880876efae2f69",
+    "relationType": "a47194eb894745579dbb72c695f1cce8"
+  },
+  {
+    "type": "createRelation",
+    "id": "915e1fb4515447d4a1e0307f8228d12a",
+    "entity": "7fe5d51b5b324542acb401c6a2fe56ea",
+    "from": "33c3b057df294788bfaf5595e8610813",
+    "to": "68f0e2e551c84c78a348560deb90b8cf",
+    "relationType": "a47194eb894745579dbb72c695f1cce8"
+  },
+  {
+    "type": "createRelation",
+    "id": "5fe3a5d2795a40cdb85ab1aed0830597",
+    "entity": "86d7c79ecd554059b6a1988f8f192b24",
+    "from": "33c3b057df294788bfaf5595e8610813",
+    "to": "8b5f51341dee4947a0bbbbe77dddb021",
+    "relationType": "a47194eb894745579dbb72c695f1cce8"
+  },
+  {
+    "type": "createRelation",
+    "id": "0ad9c137d16748379d21fadcc6459e21",
+    "entity": "fe13413e60f543969da3fa0bb3999178",
+    "from": "33c3b057df294788bfaf5595e8610813",
+    "to": "39ef7271a89f432395a39f9e845f9768",
+    "relationType": "a47194eb894745579dbb72c695f1cce8"
+  },
+  {
+    "type": "createRelation",
+    "id": "2a813fd22a6e42ec8b2ebce32e6d0642",
+    "entity": "2dd5bcdf375a4700afda5eba9c0b57fb",
+    "from": "33c3b057df294788bfaf5595e8610813",
+    "to": "2f61d2366a8540cb8b13805a0f2b7636",
+    "relationType": "a47194eb894745579dbb72c695f1cce8"
+  },
+  {
+    "type": "createEntity",
+    "id": "5e1a711cb9b2484fbacace8092c3c586",
+    "values": [
+      {
+        "property": "a126ca530c8e48d5b88882c734c38935",
+        "value": {
+          "type": "text",
+          "value": "Customer support specialist",
+          "language": "090adac0fca4822e8e719263e67620ec"
+        }
+      },
+      {
+        "property": "9b1f76ff9711404c861e59dc3fa7d037",
+        "value": {
+          "type": "text",
+          "value": "Provide frontline support for Binance P2P market, resolving customer inquiries and maintaining high-quality service standards.",
+          "language": "090adac0fca4822e8e719263e67620ec"
+        }
+      }
+    ]
+  },
+  {
+    "type": "createRelation",
+    "id": "c9aaa8f68e4c496da21b5373cc1f0dd3",
+    "entity": "29383fbab3784a0883e0b7d87dac89c8",
+    "from": "5e1a711cb9b2484fbacace8092c3c586",
+    "to": "e4e366e9d5554b6892bf7358e824afd2",
+    "relationType": "8f151ba4de204e3c9cb499ddf96f48f1"
+  },
+  {
+    "type": "createRelation",
+    "id": "d4aac4f23dc1425a99c1d4937d55d274",
+    "entity": "d3fcd468f26a4ce38d15ddf81397de83",
+    "from": "5e1a711cb9b2484fbacace8092c3c586",
+    "to": "eda164036b3e4828a802aef36973376e",
+    "relationType": "a47194eb894745579dbb72c695f1cce8"
+  },
+  {
+    "type": "createRelation",
+    "id": "68c2b3f7d96b49049fd6d67e026b0204",
+    "entity": "6d4854deb1e24ebd9845838a020fc601",
+    "from": "5e1a711cb9b2484fbacace8092c3c586",
+    "to": "2f61d2366a8540cb8b13805a0f2b7636",
+    "relationType": "a47194eb894745579dbb72c695f1cce8"
+  },
+  {
+    "type": "createRelation",
+    "id": "d7f0c3a8ba8d4d448ad3d1bd66816d09",
+    "entity": "9e104a162dee4288a0d5d582e17390d4",
+    "from": "5e1a711cb9b2484fbacace8092c3c586",
+    "to": "18f2130eaf3b45fb9fe77e8197507251",
+    "relationType": "a47194eb894745579dbb72c695f1cce8"
+  },
+  {
+    "type": "createRelation",
+    "id": "1258faffb32848fba15c1c368020479f",
+    "entity": "2ecb0c9d49bf4194aa36c82f90825c66",
+    "from": "5e1a711cb9b2484fbacace8092c3c586",
+    "to": "937bc62e038b4fe59a598d1065be0a20",
+    "relationType": "a47194eb894745579dbb72c695f1cce8"
+  },
+  {
+    "type": "createRelation",
+    "id": "2b2a2c018ee94cbcb49ad66d8fef1490",
+    "entity": "99ea2b242b33478b80770cf5517e20b9",
+    "from": "5e1a711cb9b2484fbacace8092c3c586",
+    "to": "d7a78bf6139c463497da58c8d869241e",
+    "relationType": "a47194eb894745579dbb72c695f1cce8"
+  },
+  {
+    "type": "createEntity",
+    "id": "491d15afd04e44078bf71bf641fde403",
+    "values": [
+      {
+        "property": "a126ca530c8e48d5b88882c734c38935",
+        "value": {
+          "type": "text",
+          "value": "VP of communications",
+          "language": "090adac0fca4822e8e719263e67620ec"
+        }
+      },
+      {
+        "property": "9b1f76ff9711404c861e59dc3fa7d037",
+        "value": {
+          "type": "text",
+          "value": "Senior leader who sets and runs the organization's internal and external communications strategy; protecting and strengthening brand, reputation, shaping messaging and acting as the key media spokesperson function.",
+          "language": "090adac0fca4822e8e719263e67620ec"
+        }
+      }
+    ]
+  },
+  {
+    "type": "createRelation",
+    "id": "9feae96b83f64ba0a2a550b82abddb7f",
+    "entity": "192883c6e52a479080d2f6c89b0f4e4a",
+    "from": "491d15afd04e44078bf71bf641fde403",
+    "to": "e4e366e9d5554b6892bf7358e824afd2",
+    "relationType": "8f151ba4de204e3c9cb499ddf96f48f1"
+  },
+  {
+    "type": "createRelation",
+    "id": "fcffe361f99a4b2ba49d426fae316e1e",
+    "entity": "5ac649ed26894773b6d43d2a1c4b0fa6",
+    "from": "491d15afd04e44078bf71bf641fde403",
+    "to": "1827d4b708aa4de898700de23a45213a",
+    "relationType": "a47194eb894745579dbb72c695f1cce8"
+  },
+  {
+    "type": "createRelation",
+    "id": "bc19e1e98b0e4822a78c343eca83b7c5",
+    "entity": "e5a757762acd494399840d9178ba3ee6",
+    "from": "491d15afd04e44078bf71bf641fde403",
+    "to": "f9e630eb5e7b41c7ba615aa2e4f26121",
+    "relationType": "a47194eb894745579dbb72c695f1cce8"
+  },
+  {
+    "type": "createRelation",
+    "id": "ff22dc5129314726b1cc97b7e5be44dd",
+    "entity": "1542a10f93a74404b0ea2ad3ea3648a5",
+    "from": "491d15afd04e44078bf71bf641fde403",
+    "to": "5a74f0df02ff4a22bd37e10dd845b950",
+    "relationType": "a47194eb894745579dbb72c695f1cce8"
+  },
+  {
+    "type": "createRelation",
+    "id": "16c4f6f442db43d595ee690c441c8d4b",
+    "entity": "7311b2ef2c8d42a88216989f84deaafc",
+    "from": "491d15afd04e44078bf71bf641fde403",
+    "to": "5b7f540592bb48a388e2c0eeed30c51f",
+    "relationType": "a47194eb894745579dbb72c695f1cce8"
+  },
+  {
+    "type": "createRelation",
+    "id": "816eb257eb34479a96c1fbddb9f447c6",
+    "entity": "5eb3e11b73d24d6e9c508d6dbeed34bb",
+    "from": "491d15afd04e44078bf71bf641fde403",
+    "to": "4841df0805aa4e75960a06176fb1ec25",
+    "relationType": "a47194eb894745579dbb72c695f1cce8"
+  },
+  {
+    "type": "createRelation",
+    "id": "07afbc55e10c4603a95692a8b46ad4b6",
+    "entity": "9e6b5d7f9a93433ea49cdce417fe6f86",
+    "from": "491d15afd04e44078bf71bf641fde403",
+    "to": "55aa4251284644f9bbbc612b0a83a1cb",
+    "relationType": "a47194eb894745579dbb72c695f1cce8"
+  },
+  {
+    "type": "createRelation",
+    "id": "430afcf0015f4c93b616ee96132487c1",
+    "entity": "d9053c09f6e44b868f7a280366267237",
+    "from": "491d15afd04e44078bf71bf641fde403",
+    "to": "39ef7271a89f432395a39f9e845f9768",
+    "relationType": "a47194eb894745579dbb72c695f1cce8"
+  },
+  {
+    "type": "createRelation",
+    "id": "7a1d3f6cc4114f3ab146ba5c5d5ed91a",
+    "entity": "aec274d988c14b1496ed2d61302247fa",
+    "from": "8b3c3562f5664308adf4ef9827a55485",
+    "to": "fad182c0fe9640b4ac7f6b9186614cf6",
+    "relationType": "bff2a3952b694d9bbd4a6e5f9fe1714f"
+  },
+  {
+    "type": "createRelation",
+    "id": "0aaf785087a94faeb38efc9858f096cb",
+    "entity": "e5a4b5263a5d41bf8b01b9402bce9055",
+    "from": "e7058a0d63c74e508e66979a0d06c7b0",
+    "to": "fad182c0fe9640b4ac7f6b9186614cf6",
+    "relationType": "bff2a3952b694d9bbd4a6e5f9fe1714f"
+  },
+  {
+    "type": "createRelation",
+    "id": "ea0dd9fb63ae4837a14480ef843a8a9a",
+    "entity": "75a73766a3434aa0a31c83295864ccae",
+    "from": "4729dab974ad46e9b0669834aea685be",
+    "to": "fad182c0fe9640b4ac7f6b9186614cf6",
+    "relationType": "bff2a3952b694d9bbd4a6e5f9fe1714f"
+  },
+  {
+    "type": "createRelation",
+    "id": "b0c5145e3bc34d139e1e07c394aeb3cc",
+    "entity": "0470ed50187f4021b7761d04e6451233",
+    "from": "2e4b94e0a9224ea4845b8d6017e2b01a",
+    "to": "fad182c0fe9640b4ac7f6b9186614cf6",
+    "relationType": "bff2a3952b694d9bbd4a6e5f9fe1714f"
+  },
+  {
+    "type": "createRelation",
+    "id": "1b45e9db2d4d4775984898f5992aff4c",
+    "entity": "e4e7ce92da7147e5aca93404565a82c1",
+    "from": "41a244a366c94fcf9e77eb9fba5a6080",
+    "to": "fad182c0fe9640b4ac7f6b9186614cf6",
+    "relationType": "bff2a3952b694d9bbd4a6e5f9fe1714f"
+  },
+  {
+    "type": "createRelation",
+    "id": "91c3e177ab574232a7e58e817584da3d",
+    "entity": "7c44a018c2414223a46a5c4c00183aeb",
+    "from": "39ef7271a89f432395a39f9e845f9768",
+    "to": "fad182c0fe9640b4ac7f6b9186614cf6",
+    "relationType": "bff2a3952b694d9bbd4a6e5f9fe1714f"
+  },
+  {
+    "type": "createRelation",
+    "id": "8ea6ea112b0c463fad04bcdd91b90073",
+    "entity": "3003e14fa97f41ecb62edd6d1762dff2",
+    "from": "39ef7271a89f432395a39f9e845f9768",
+    "to": "33c3b057df294788bfaf5595e8610813",
+    "relationType": "bff2a3952b694d9bbd4a6e5f9fe1714f"
+  },
+  {
+    "type": "createRelation",
+    "id": "d11b4e373bc54fd98c98f9f329154aae",
+    "entity": "6bc3321635a74b64985dafa972b74bfb",
+    "from": "39ef7271a89f432395a39f9e845f9768",
+    "to": "491d15afd04e44078bf71bf641fde403",
+    "relationType": "bff2a3952b694d9bbd4a6e5f9fe1714f"
+  },
+  {
+    "type": "createRelation",
+    "id": "274204cb7d2d4d95a2400fc414c349d4",
+    "entity": "52a233a253df484baaf5d54a89eecca9",
+    "from": "c91bcfc152d343a997860bf3366d4cc4",
+    "to": "fad182c0fe9640b4ac7f6b9186614cf6",
+    "relationType": "bff2a3952b694d9bbd4a6e5f9fe1714f"
+  },
+  {
+    "type": "createRelation",
+    "id": "2e30f67d735d44118d70a1be85e49713",
+    "entity": "bf45a5e63c6749afb3bdd45b6643a1b0",
+    "from": "1827d4b708aa4de898700de23a45213a",
+    "to": "33c3b057df294788bfaf5595e8610813",
+    "relationType": "bff2a3952b694d9bbd4a6e5f9fe1714f"
+  },
+  {
+    "type": "createRelation",
+    "id": "b7cef41f125a407bb192003da820b33c",
+    "entity": "227b5ee7f1fe44f39eafd1abfc25af6b",
+    "from": "1827d4b708aa4de898700de23a45213a",
+    "to": "491d15afd04e44078bf71bf641fde403",
+    "relationType": "bff2a3952b694d9bbd4a6e5f9fe1714f"
+  },
+  {
+    "type": "createRelation",
+    "id": "124623e552e7496f87e94defe991b686",
+    "entity": "34d088bfcc6b4b4ca708ffbbb33ace37",
+    "from": "b39a5e2a56a548499e6eb86a056ce8af",
+    "to": "33c3b057df294788bfaf5595e8610813",
+    "relationType": "bff2a3952b694d9bbd4a6e5f9fe1714f"
+  },
+  {
+    "type": "createRelation",
+    "id": "d18cc46a275b42098bef28cb493caf1f",
+    "entity": "95eb3d25a0d14b988ad2d1ab544e4d9f",
+    "from": "b512a3fb7bf447d395880876efae2f69",
+    "to": "33c3b057df294788bfaf5595e8610813",
+    "relationType": "bff2a3952b694d9bbd4a6e5f9fe1714f"
+  },
+  {
+    "type": "createRelation",
+    "id": "f63fbc4deb134e678618b39174eeac28",
+    "entity": "7670b211cbb24d1885f56ec4800c669d",
+    "from": "68f0e2e551c84c78a348560deb90b8cf",
+    "to": "33c3b057df294788bfaf5595e8610813",
+    "relationType": "bff2a3952b694d9bbd4a6e5f9fe1714f"
+  },
+  {
+    "type": "createRelation",
+    "id": "92212e49831c45a8b5df9a19563a5d24",
+    "entity": "7d312143ece54c8289c9b130255e07fb",
+    "from": "8b5f51341dee4947a0bbbbe77dddb021",
+    "to": "33c3b057df294788bfaf5595e8610813",
+    "relationType": "bff2a3952b694d9bbd4a6e5f9fe1714f"
+  },
+  {
+    "type": "createRelation",
+    "id": "ea8f9d57d5a241a0846968b178b390a1",
+    "entity": "55ea2d86f2a84f25ac0e6c0c6bcd7e23",
+    "from": "2f61d2366a8540cb8b13805a0f2b7636",
+    "to": "33c3b057df294788bfaf5595e8610813",
+    "relationType": "bff2a3952b694d9bbd4a6e5f9fe1714f"
+  },
+  {
+    "type": "createRelation",
+    "id": "f2c6a6a6d73a4f5d9f574579f5fbe89d",
+    "entity": "96b5c5b524184826ab4d51838ae62366",
+    "from": "2f61d2366a8540cb8b13805a0f2b7636",
+    "to": "5e1a711cb9b2484fbacace8092c3c586",
+    "relationType": "bff2a3952b694d9bbd4a6e5f9fe1714f"
+  },
+  {
+    "type": "createRelation",
+    "id": "ed05d199a11641b29ed963c4f47cf2ce",
+    "entity": "d3f5f71a55134d028652a7ba34d1824a",
+    "from": "eda164036b3e4828a802aef36973376e",
+    "to": "5e1a711cb9b2484fbacace8092c3c586",
+    "relationType": "bff2a3952b694d9bbd4a6e5f9fe1714f"
+  },
+  {
+    "type": "createRelation",
+    "id": "7d19c3a0f0464bf897c0d13fd74aea3e",
+    "entity": "8df51b3b8d4849889c1f75a31372cdb5",
+    "from": "18f2130eaf3b45fb9fe77e8197507251",
+    "to": "5e1a711cb9b2484fbacace8092c3c586",
+    "relationType": "bff2a3952b694d9bbd4a6e5f9fe1714f"
+  },
+  {
+    "type": "createRelation",
+    "id": "be24fbdf2ef84dbd82d61db2489ece16",
+    "entity": "12c46ef44dae4fd699a96c3104375f34",
+    "from": "937bc62e038b4fe59a598d1065be0a20",
+    "to": "5e1a711cb9b2484fbacace8092c3c586",
+    "relationType": "bff2a3952b694d9bbd4a6e5f9fe1714f"
+  },
+  {
+    "type": "createRelation",
+    "id": "23aafadb727443cf9bd56e26fcfe54c0",
+    "entity": "3b69d1e6a81648a2a5f4973c0e14ac57",
+    "from": "d7a78bf6139c463497da58c8d869241e",
+    "to": "5e1a711cb9b2484fbacace8092c3c586",
+    "relationType": "bff2a3952b694d9bbd4a6e5f9fe1714f"
+  },
+  {
+    "type": "createRelation",
+    "id": "d94ed34db39e42819ef6e5ccfe562add",
+    "entity": "afee51d8a59942f29618066512916b4c",
+    "from": "f9e630eb5e7b41c7ba615aa2e4f26121",
+    "to": "491d15afd04e44078bf71bf641fde403",
+    "relationType": "bff2a3952b694d9bbd4a6e5f9fe1714f"
+  },
+  {
+    "type": "createRelation",
+    "id": "6b5198ab72004eb5865a0f701942db22",
+    "entity": "572716e0e26c434aa07cb6ae25b5e41b",
+    "from": "5a74f0df02ff4a22bd37e10dd845b950",
+    "to": "491d15afd04e44078bf71bf641fde403",
+    "relationType": "bff2a3952b694d9bbd4a6e5f9fe1714f"
+  },
+  {
+    "type": "createRelation",
+    "id": "0bdbfebcc80d4c2b879e5b6b0220112a",
+    "entity": "eef36c966fe64fc09fc42b68181809e6",
+    "from": "5b7f540592bb48a388e2c0eeed30c51f",
+    "to": "491d15afd04e44078bf71bf641fde403",
+    "relationType": "bff2a3952b694d9bbd4a6e5f9fe1714f"
+  },
+  {
+    "type": "createRelation",
+    "id": "53da2e6ae0a947fc9573a12dc3edb9be",
+    "entity": "cd4340f246574ad9befc2cf9ab3824f0",
+    "from": "4841df0805aa4e75960a06176fb1ec25",
+    "to": "491d15afd04e44078bf71bf641fde403",
+    "relationType": "bff2a3952b694d9bbd4a6e5f9fe1714f"
+  },
+  {
+    "type": "createRelation",
+    "id": "e6beec676b7949faa7002aedde445be9",
+    "entity": "273ea6e8ff47483e9c5e61626e4b6598",
+    "from": "55aa4251284644f9bbbc612b0a83a1cb",
+    "to": "491d15afd04e44078bf71bf641fde403",
+    "relationType": "bff2a3952b694d9bbd4a6e5f9fe1714f"
+  }
+]
